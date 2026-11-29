@@ -1,4 +1,4 @@
 # Clima_v0.1
 
-Fiz esse aplicativo e ele é capaz de fazer requisição a um servidor e entregar informações sobre clima de cidades, ainda está em fase de desenvolvimento mas logo fica pronto.
+Fiz esse aplicativo e ele é capaz de fazer requisição a um servidor e entregar **informações sobre clima de cidades**, ainda está em fase de desenvolvimento mas logo fica pronto.
 
